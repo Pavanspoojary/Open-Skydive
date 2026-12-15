@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.png?v=2" width="100%" alt="Open Skydive — Your desktop, by voice or text.">
+  <img src="docs/banner.png?v=3" width="100%" alt="Open Skydive — Your desktop, by voice or text.">
 </p>
 
 # Open Skydive
